@@ -64,6 +64,7 @@ async def test_manager_diagnostics_redact_access_token(
             "tls://p@ss@192.168.0.1:27015",
             f"tls://{REDACTED}@192.168.0.1:27015",
         ),
+        ("p@ss@192.168.0.1:27015", f"{REDACTED}@192.168.0.1:27015"),
         ("tls://192.168.0.1:27015", "tls://192.168.0.1:27015"),
     ],
 )
